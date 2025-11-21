@@ -1,0 +1,5 @@
+{
+  "name": "Reminder Tugas SMA",
+  "description": "A single-page web application to manage high school tasks. It includes features like login/register, CRUD for tasks, filtering, sorting, DOCX export/import, and a dark mode toggle. All data is stored locally in the browser.",
+  "requestFramePermissions": []
+}
